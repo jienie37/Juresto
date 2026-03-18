@@ -1,0 +1,77 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-bg: #f0f2f5;
+  --color-surface: #ffffff;
+  --color-text-primary: #1a1a2e;
+  --color-text-secondary: #6b7280;
+  --color-divider: #e5e7eb;
+  --color-green: #10b981;
+  --color-green-dark: #059669;
+  --color-red: #dc2626;
+  --color-red-light: #ef4444;
+  --color-orange: #f97316;
+  --color-header: #1e293b;
+  --color-accent: #6366f1;
+  --color-accent-hover: #4f46e5;
+
+  /* Category colours */
+  --color-chicken: #fde68a;
+  --color-chicken-active: #f59e0b;
+  --color-burgers: #fcd5b5;
+  --color-burgers-active: #f97316;
+  --color-pasta: #bbf7d0;
+  --color-pasta-active: #10b981;
+  --color-pizza: #fecaca;
+  --color-pizza-active: #ef4444;
+  --color-sides: #e0e7ff;
+  --color-sides-active: #6366f1;
+  --color-desserts: #fbcfe8;
+  --color-desserts-active: #ec4899;
+  --color-drinks: #bae6fd;
+  --color-drinks-active: #0ea5e9;
+
+  --radius: 12px;
+  --radius-lg: 18px;
+  --shadow: 0 2px 12px rgba(0,0,0,0.08);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
+  --transition: 0.2s ease;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+  transition: transform var(--transition), opacity var(--transition), background var(--transition), box-shadow var(--transition);
+}
+
+button:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Smooth page transitions */
+.page-enter {
+  animation: pageIn 0.3s ease;
+}
+
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
